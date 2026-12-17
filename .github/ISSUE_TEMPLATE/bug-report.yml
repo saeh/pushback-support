@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report unexpected behavior or an error in Pushback for Jira
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what went wrong and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ticket / epic ...
+        2. Run Pushback with scope ...
+        3. See error ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS (optional)
+      placeholder: e.g., Chrome on macOS

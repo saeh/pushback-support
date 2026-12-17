@@ -1,0 +1,25 @@
+name: Support Request
+description: Get help with installing, configuring, or using Pushback in Jira Cloud
+labels: ["support"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: How can we help?
+      description: Please describe your question or issue. Do not include sensitive customer data or credentials.
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where in Jira did this happen?
+      options:
+        - Jira Issue Panel
+        - Pushback Project Page (Collection / JQL)
+        - Installation / Licensing
+        - Other
+  - type: textarea
+    id: steps
+    attributes:
+      label: Additional context (optional)
+      description: Any error messages or screenshots that would help us troubleshoot faster.
